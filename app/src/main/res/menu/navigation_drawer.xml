@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_translate"
+            android:icon="@drawable/ic_translate"
+            android:title="@string/nav_translate" />
+        <item
+            android:id="@+id/nav_conversation"
+            android:icon="@drawable/ic_chat"
+            android:title="@string/title_conversation" />
+        <item
+            android:id="@+id/nav_models"
+            android:icon="@drawable/ic_models"
+            android:title="@string/title_models" />
+        <item
+            android:id="@+id/nav_settings"
+            android:icon="@drawable/ic_settings_black_24dp"
+            android:title="@string/menu_settings" />
+    </group>
+</menu>

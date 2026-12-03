@@ -1,0 +1,110 @@
+<resources>
+    <string name="app_name">Trợ Lý Thông Dịch AI</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Cài đặt</string>
+
+    <string name="menu_transform">Transform</string>
+    <string name="menu_reflow">Reflow</string>
+    <string name="menu_slideshow">Slideshow</string>
+    <string name="menu_settings">Cài đặt</string>
+
+    <string name="lorem_ipsum_title">Lorem Ipsum"</string>
+    <string name="lorem_ipsum">Lorem Ipsum is simply placeholder text of the printing and
+        typesetting industry. Lorem Ipsum has been the industry\'s standard placeholder text ever
+        since the 1500s, when an unknown printer took a galley of type and scrambled it to make a
+        type specimen book"
+    </string>
+    <string name="fab_content_description">Represents a view to invoke an action</string>
+    <string name="image_view_item_transform_content_description">Represents an image view in the
+        item
+    </string>
+
+    <!-- Navigation -->
+    <string name="nav_translate">Dịch</string>
+    <string name="nav_conversation">Hội thoại</string>
+    <string name="nav_models">Mô hình AI</string>
+    <string name="title_translate">Dịch văn bản &amp; giọng nói</string>
+    <string name="title_conversation">Thông dịch hội thoại</string>
+    <string name="title_models">Mô hình AI ngoại tuyến</string>
+
+    <!-- Common -->
+    <string name="voice_label">Giọng đọc</string>
+    <string name="action_listen">Nghe</string>
+    <string name="action_listen_again">Nghe lại</string>
+    <string name="action_speak">Bấm để nói</string>
+    <string name="action_listening">Đang nghe…</string>
+    <string name="action_copy">Sao chép</string>
+    <string name="action_clear">Xóa văn bản</string>
+    <string name="action_swap">Đổi chiều dịch</string>
+    <string name="copied">Đã sao chép bản dịch</string>
+
+    <!-- Translate -->
+    <string name="hint_source">Nhập văn bản cần dịch hoặc bấm nút mic…</string>
+    <string name="hint_target">Bản dịch sẽ hiện ở đây…</string>
+    <string name="action_translate">Dịch</string>
+    <string name="action_mic">Nói để dịch</string>
+    <string name="action_listen_result">Nghe bản dịch</string>
+
+    <!-- Conversation -->
+    <string name="person_1">Người 1</string>
+    <string name="person_2">Người 2</string>
+    <string name="hint_person">Bấm mic bên dưới rồi nói…</string>
+    <string name="divider_two_way">Thông dịch 2 chiều luân phiên</string>
+    <string name="headset_connected">Đã kết nối tai nghe · Người 1 nghe tai trái, Người 2 nghe tai phải</string>
+    <string name="headset_speaker">Đang dùng loa ngoài · Cắm tai nghe để tách âm 2 tai</string>
+    <string name="hands_free_title">Tự động nghe liên tục</string>
+    <string name="hands_free_desc">Tự nhận diện lượt nói, không cần bấm mic</string>
+    <string name="auto_speak_title">Tự đọc bản dịch</string>
+    <string name="auto_speak_desc">Đọc to ngay khi dịch xong</string>
+
+    <!-- Models -->
+    <string name="models_subtitle">Tải mô hình về máy để dịch hoàn toàn không cần internet.</string>
+    <string name="models_wifi_hint">Nên tải bằng Wi-Fi: mô hình lớn có thể tốn 1,5–3,5 GB dữ liệu.</string>
+    <string name="models_section_fast">Dịch nhanh · ~30 MB mỗi ngôn ngữ</string>
+    <string name="models_section_llm">Dịch tự nhiên hơn · nặng và chậm hơn (1,5–3,5 GB)</string>
+    <string name="lang_en">Tiếng Anh</string>
+    <string name="lang_zh">Tiếng Trung</string>
+    <string name="lang_vi">Tiếng Việt</string>
+    <string name="lang_ja">Tiếng Nhật</string>
+    <string name="model_size_qwen">Dung lượng ~1,8 GB</string>
+    <string name="model_size_llama">Dung lượng ~1,5 GB</string>
+    <string name="model_status_ready">Trạng thái: Sẵn sàng</string>
+    <string name="model_download">Tải xuống</string>
+    <string name="model_downloaded">✓ Đã tải</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Cài đặt</string>
+    <string name="settings_voice_section">Giọng đọc</string>
+    <string name="settings_pitch">Tông giọng</string>
+    <string name="pitch_male">Nam</string>
+    <string name="pitch_default">Mặc định</string>
+    <string name="pitch_female">Nữ</string>
+    <string name="settings_speed">Tốc độ đọc</string>
+    <string name="speed_slow">0,8x Chậm</string>
+    <string name="speed_normal">1,0x Thường</string>
+    <string name="speed_fast">1,2x Nhanh</string>
+    <string name="settings_natural_voice">Giọng tự nhiên đã cài trên máy</string>
+    <string name="settings_system_tts">Cài đặt giọng đọc hệ thống</string>
+    <string name="settings_test_voice">Thử giọng đọc</string>
+    <string name="test_vi">Tiếng Việt</string>
+    <string name="test_zh">Tiếng Trung</string>
+    <string name="test_en">Tiếng Anh</string>
+    <string name="test_ja">Tiếng Nhật</string>
+    <string name="settings_engine_section">Bộ máy dịch</string>
+    <string name="engine_mlkit">Nhanh · Google ML Kit (~30 MB mỗi ngôn ngữ)</string>
+    <string name="engine_qwen">Tự nhiên hơn · Qwen 2.5 (cần tải ~1,8 GB)</string>
+    <string name="engine_llama">Tự nhiên hơn · Llama 3.2 (cần tải ~1,5 GB)</string>
+    <string name="settings_advanced">Nâng cao</string>
+    <string name="settings_llm_path">Đường dẫn file mô hình LLM (.task / .bin / .gguf)</string>
+    <string name="settings_llm_path_hint">/storage/emulated/0/Android/data/…/files/models/</string>
+    <string name="settings_pick_file">📂 Chọn File Model</string>
+    <string name="settings_stt_section">Nhận diện giọng nói Ngoại tuyến (STT Offline)</string>
+    <string name="settings_stt_desc">Để bấm mic thu âm khi không có mạng, bạn cần tải gói giọng nói ngoại tuyến (Tiếng Việt, Tiếng Trung, Tiếng Anh, Tiếng Nhật) trong Cài đặt Google Voice Search.</string>
+    <string name="settings_open_stt">⚙️ Cài đặt gói giọng nói Offline Android (Voice Search)</string>
+    <string name="settings_btn_diagnostic">🔍 Kiểm Tra Giọng Nói, STT &amp; Tính Năng Hệ Thống</string>
+    <string name="settings_diagnostic_title">🔍 Kết Quả Kiểm Tra Hệ Thống</string>
+</resources>

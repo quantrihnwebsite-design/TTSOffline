@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Compatibility Material Colors -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+    <!-- Brand -->
+    <color name="brand_primary">#FF4F46E5</color>
+    <color name="brand_primary_dark">#FF3730A3</color>
+    <color name="brand_secondary">#FF0D9488</color>
+    <color name="brand_secondary_dark">#FF0F766E</color>
+
+    <!-- Surfaces -->
+    <color name="bg_screen">#FFF4F6FB</color>
+    <color name="bg_card">#FFFFFFFF</color>
+    <color name="bg_chip">#FFEEF2FF</color>
+    <color name="bg_banner">#FFE0E7FF</color>
+    <color name="stroke">#FFE2E8F0</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FF0F172A</color>
+    <color name="text_secondary">#FF475569</color>
+    <color name="text_on_banner">#FF312E81</color>
+
+    <!-- State -->
+    <color name="mic_active">#FFDC2626</color>
+</resources>

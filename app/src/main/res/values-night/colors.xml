@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#FF6366F1</color>
+    <color name="brand_primary_dark">#FF1E1B4B</color>
+    <color name="brand_secondary">#FF14B8A6</color>
+    <color name="brand_secondary_dark">#FF0F766E</color>
+
+    <color name="bg_screen">#FF0F1220</color>
+    <color name="bg_card">#FF1A1F33</color>
+    <color name="bg_chip">#FF272E4A</color>
+    <color name="bg_banner">#FF26304F</color>
+    <color name="stroke">#FF2E3656</color>
+
+    <color name="text_primary">#FFE5E7EB</color>
+    <color name="text_secondary">#FF94A3B8</color>
+    <color name="text_on_banner">#FFC7D2FE</color>
+
+    <color name="mic_active">#FFEF4444</color>
+</resources>

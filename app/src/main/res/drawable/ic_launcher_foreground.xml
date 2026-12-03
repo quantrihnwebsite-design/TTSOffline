@@ -1,0 +1,43 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer Headphones Arc -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M30,55 A24,24 0 0,1 78,55" />
+
+    <!-- Left Ear Cup -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,52 h8 a3,3 0 0,1 3,3 v12 a3,3 0 0,1 -3,3 h-8 a3,3 0 0,1 -3,-3 v-12 a3,3 0 0,1 3,-3 Z" />
+
+    <!-- Right Ear Cup -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M76,52 h8 a3,3 0 0,1 3,3 v12 a3,3 0 0,1 -3,3 h-8 a3,3 0 0,1 -3,-3 v-12 a3,3 0 0,1 3,-3 Z" />
+
+    <!-- Center Speech Bubble A (Translation) -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M36,36 h24 a6,6 0 0,1 6,6 v12 a6,6 0 0,1 -6,6 h-12 l-6,6 v-6 h-6 a6,6 0 0,1 -6,-6 v-12 a6,6 0 0,1 6,-6 Z" />
+
+    <!-- AI Translate Symbol 'A' in bubble -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,42 l-4,10 h2.5 l0.8,-2 h4.4 l0.8,2 h2.5 l-4,-10 h-3 Z M48,48 l1.5,-4 l1.5,4 h-3 Z" />
+
+    <!-- AI Wave Accent -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M42,75 Q54,82 66,75" />
+
+</vector>
